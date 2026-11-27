@@ -1,0 +1,8 @@
+name: ctx-monitor
+version: "1.0.0"
+description: >-
+  Status bar chip for the Hermes desktop app — live session context usage and
+  memory store fill. Ships no tools or hooks: the Python half only serves the
+  memory-store stats endpoint its desktop chip reads.
+requires_hermes: ">=0.23.4"
+license: MIT
